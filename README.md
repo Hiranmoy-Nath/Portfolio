@@ -28,7 +28,7 @@ Blending traditional values with modern technology, I believe in continuous lear
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · HTML</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Web Development · Cybersecurity · Data Analytics · Artificial IntelligenceL</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>5 repositories · 0 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>16 contributions · 5 active days</p></td>
 </tr>
@@ -113,3 +113,5 @@ Blending traditional values with modern technology, I believe in continuous lear
 <td width="38%" valign="middle" align="right"><a href="https://github.com/hiranmoy-nath">GitHub</a></td>
 </tr>
 </table>
+
+<p align="center"><sub>Hiranmoy Nath · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
