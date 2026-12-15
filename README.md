@@ -1,12 +1,18 @@
-div align="center">
+<div align="center">
 
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · hiranmoy-nath</sub></p>
+<p><sub>Hiranmoy-Nath</sub></p>
 <h1>Hiranmoy Nath</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Hiranmoy Nath is a Computer Science student skilled in web development and cybersecurity, blending traditional values with modern tech.</p>
+<h2>Aspiring IT Professional | Web Development | Cybersecurity | Data Analytics | AI & Emerging Technologies</h2>
+<p>Hi, I'm Hiranmoy Nath 👋
+
+I'm a Computer Science student passionate about technology, with interests in Web Development, Cybersecurity, Data Analytics, Artificial Intelligence, and emerging technologies.
+
+I enjoy learning new technologies, building projects, solving problems, and continuously expanding my technical skills.
+
+Blending traditional values with modern technology, I believe in continuous learning and innovation.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Work From Home</sub></p>
 <p><a href="https://github.com/hiranmoy-nath">GitHub</a></p>
@@ -107,5 +113,3 @@ div align="center">
 <td width="38%" valign="middle" align="right"><a href="https://github.com/hiranmoy-nath">GitHub</a></td>
 </tr>
 </table>
-
-<p align="center"><sub>Hiranmoy Nath · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
